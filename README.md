@@ -1,77 +1,103 @@
-![Harrington](assets/readme-banner.png)
+![Harrington Technology: build apps with AI, from idea to release](assets/social-preview-1280x640.png)
 
 # Harrington
 
-**Build apps with AI, from idea to release, on your Mac.**
+**Build apps with AI, from idea to release.**
 
-Harrington is a local-first AI coding app for Apple Silicon Macs, made by Harrington Technology. It takes you from a rough idea through a plan, small steps, checks, the build and the release, and asks you multiple-choice questions along the way.
+Tell Harrington what you want to make. It asks a few multiple-choice questions in plain English, writes the plan, builds the app in small steps with the checks written first, and gets it ready to release.
 
-This is Harrington Technology's public repository. It holds the install steps, the downloads for each release and the licence. The code lives in a private repository.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mac-dark.png">
+  <img src="assets/mac-light.png" width="100%" alt="Harrington for Mac, in a project called Garden Planner. Harrington has built the watering schedules and all its tests pass. Under the words Your turn it asks when a reminder should arrive, and recommends the evening before. A panel lists what done means.">
+</picture>
+
+This is Harrington Technology's public repository. It holds the downloads for each release, the install steps and the licence. The code lives in a private repository.
+
+## Get Harrington
+
+You need a free Harrington account. [Create one here](https://harrington.technology/signup), or in Harrington when it opens. Sign in with the same account on each app, and your projects and chats are there.
+
+### Mac app
+
+Windows and buttons. If you are not sure which one to get, pick this one.
+
+1. [Download Harrington for Mac](https://harrington.technology/mac/download).
+2. Open the file and drag Harrington to Applications.
+3. Open it and sign in.
+
+It needs an Apple Silicon Mac (M1 or later) with macOS 26 or later. It looks for a new version once a day, and installs it when you say so.
+
+### Terminal
+
+The same Harrington, for people who like to type.
+
+```sh
+brew install neon-atlas/tap/harrington
+harrington
+```
+
+It needs an Apple Silicon Mac and [Homebrew](https://brew.sh), which installs Node.js 26 with Harrington if you do not have it. Type `/update` in Harrington to get the newest version.
+
+### Chrome extension
+
+[Add it from the Chrome Web Store](https://chromewebstore.google.com/detail/harrington/ieidhpgpcgdeimbggccpeingioieognh), and Harrington can open your app in Chrome and try it while you watch. Type `/chrome` in Harrington to set it up.
+
+### iPhone app
+
+Read your sessions, answer Harrington's questions and send the next request, wherever you are. It is coming to the App Store.
+
+<p align="center">
+  <img src="assets/terminal.png" height="480" alt="Harrington in the terminal. You asked for a weekly meal planner. Harrington asks who it is for, and has its recommended answer picked.">
+  &nbsp;&nbsp;
+  <img src="assets/iphone.png" height="480" alt="Harrington for iPhone, with a question from a chat on the Mac and three answers to tap.">
+</p>
 
 ## Runs on the AI you choose
 
-- A free AI that runs on your Mac, through llama.cpp
+- A free AI that runs on your Mac, through llama.cpp. It needs 16 GB of memory or more.
 - Your own key from Anthropic, OpenAI, DeepSeek, Kimi or xAI
 - The Claude Code you already use, on your own plan
 
 Harrington never charges you for AI use.
 
-## Install
+## What works today
 
-```sh
-brew install neon-atlas/tap/harrington
-```
+- The steps from an idea to a plan, small pieces of work, the build and the release, kept in your project as plain text files you own
+- Multiple-choice questions with a recommendation, and every answer saved
+- Checks written before the code. Only you mark a piece of work done, once every check has passed.
+- More than 100 services to connect, such as GitHub, Notion, Linear, Figma, Slack and Stripe, and tools of your own through MCP
+- Harrington Pages: ask for a report, a plan or a price list, and share it with people you name, with your organisation or by link
 
-Then start it:
-
-```sh
-harrington
-```
-
-Your browser opens so you can sign in to a free Harrington account. The setup questions that follow pick an AI for you, and can install a free local one.
-
-Requirements:
-
-- An Apple Silicon Mac (M1 or later)
-- [Homebrew](https://brew.sh)
-- Node.js 26, which Homebrew installs with Harrington if you do not have it
-
-## Update
-
-```sh
-brew upgrade harrington
-```
+Your files stay on your Mac. If you choose a paid AI, the code it works on goes to that company. Your chats and pages are kept in your account, and the [privacy notice](https://harrington.technology/privacy) says how.
 
 ## Uninstall
+
+Drag Harrington from Applications to the Bin, or run this for the terminal app:
 
 ```sh
 brew uninstall harrington
 ```
 
-Your settings, chats and cache stay on your Mac, in `~/.config/harrington-technology`, `~/.local/share/harrington-technology` and `~/.cache/harrington-technology`. Delete those folders to remove them.
-
-## What it looks like
-
-![Harrington theme preview](assets/theme-preview.png)
+Your settings, chats and cache stay on your Mac, in `~/.config/harrington-technology`, `~/.local/share/harrington-technology` and `~/.cache/harrington-technology`. Delete those folders to remove them. What your account keeps, you can delete on [your account page](https://harrington.technology/account).
 
 ## Downloads
 
-Each version is on this repository's [Releases](https://github.com/Neon-Atlas/harrington/releases) page, with its SHA-256 checksum. Homebrew installs from there. The formula itself lives in [Neon-Atlas/homebrew-tap](https://github.com/Neon-Atlas/homebrew-tap), which also keeps the downloads for versions up to 1.0.3.
+Every version of each app is on this repository's [Releases](https://github.com/Neon-Atlas/harrington/releases) page. [What changed in each one](https://harrington.technology/releases) is also on the website. Homebrew installs from here. The formula itself lives in [Neon-Atlas/homebrew-tap](https://github.com/Neon-Atlas/homebrew-tap), which also keeps the terminal app's downloads up to 1.0.3.
 
 ## What is in this repository
 
-| Path        | What it is                           |
-| ----------- | ------------------------------------ |
-| `README.md` | This page                            |
-| `assets/`   | The Harrington images this page uses |
-| `LICENSE`   | The licence for Harrington           |
+| Path        | What it is                         |
+| ----------- | ---------------------------------- |
+| `README.md` | This page                          |
+| `assets/`   | Harrington's pictures and its icon |
+| `LICENSE`   | The licence for Harrington         |
 
 ## Harrington Technology
 
 Harrington is made by Neon Atlas Ltd (company number 17390701) in the United Kingdom.
 
 - Website: [harrington.technology](https://harrington.technology)
-- Install guide: [harrington.technology/download](https://harrington.technology/download)
+- Guide: [harrington.technology/docs](https://harrington.technology/docs)
 - Pricing: [harrington.technology/pricing](https://harrington.technology/pricing)
 - Privacy notice: [harrington.technology/privacy](https://harrington.technology/privacy)
 - Terms of service: [harrington.technology/terms](https://harrington.technology/terms)
