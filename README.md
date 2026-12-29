@@ -44,7 +44,7 @@ It needs an Apple Silicon Mac and [Homebrew](https://brew.sh), which installs No
 
 ### iPhone app
 
-Read your sessions, answer Harrington's questions and send the next request, wherever you are. It is coming to the App Store.
+[Get it on the App Store](https://apps.apple.com/app/id6851184778). Read your sessions, answer Harrington's questions and send the next request, wherever you are. It is free, and it needs iOS 26 or later.
 
 <p align="center">
   <img src="assets/terminal.png" height="480" alt="Harrington in the terminal. You asked for a weekly meal planner. Harrington asks who it is for, and has its recommended answer picked.">
