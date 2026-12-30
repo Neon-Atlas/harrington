@@ -69,7 +69,7 @@ Harrington never charges you for AI use.
 - Your Mac can stay awake while Harrington is open, so you can walk away from it. Leave the lid open.
 - More than 100 services to connect, such as GitHub, Notion, Linear, Figma, Slack and Stripe, and tools of your own through MCP
 - Harrington Pages: ask for a report, a plan or a price list, and share it with people you name, with your organisation or by link. What you made in Claude can come over as a page too.
-- Shared projects: invite somebody by email address, and they see what a project is for, its README and pictures, its key decisions and who is in it, never your chats or what you spend. You choose who can edit it
+- Shared projects: invite somebody by email address, and they see what a project is for, its README and pictures, its key decisions and who is in it, never what you spend or your other files. You choose who can edit it. Everybody works on their own copy, and can let the others read their chats
 - Any file in a message, such as a spreadsheet, a PDF or a ZIP
 
 Your code stays on your Mac. If you choose a paid AI, the code it works on goes to that company. Your chats and pages, and each project's README and pictures, are kept in your account, and the [privacy notice](https://harrington.technology/privacy) says how.
