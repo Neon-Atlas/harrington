@@ -44,7 +44,7 @@ It needs an Apple Silicon Mac and [Homebrew](https://brew.sh), which installs No
 
 ### iPhone app
 
-[Get it on the App Store](https://apps.apple.com/app/id6851184778). Read your sessions, answer Harrington's questions and send the next request, wherever you are. It is free, and it needs iOS 26 or later.
+[Get it on the App Store](https://apps.apple.com/app/id6851184778). Read your sessions, answer Harrington's questions, send the next request and start a new chat, wherever you are. It is free, and it needs iOS 26 or later.
 
 <p align="center">
   <img src="assets/terminal.png" height="480" alt="Harrington in the terminal. You asked for a weekly meal planner. Harrington asks who it is for, and has its recommended answer picked.">
@@ -66,7 +66,9 @@ Harrington never charges you for AI use.
 - Multiple-choice questions with a recommendation, and every answer saved
 - Checks written before the code. Only you mark a piece of work done, once every check has passed.
 - More than 100 services to connect, such as GitHub, Notion, Linear, Figma, Slack and Stripe, and tools of your own through MCP
-- Harrington Pages: ask for a report, a plan or a price list, and share it with people you name, with your organisation or by link
+- Harrington Pages: ask for a report, a plan or a price list, and share it with people you name, with your organisation or by link. What you made in Claude can come over as a page too.
+- Shared projects: invite somebody by email address, and they can read a project's plan, stories, releases and progress, never your chats or what you spend
+- Any file in a message, such as a spreadsheet, a PDF or a ZIP
 
 Your files stay on your Mac. If you choose a paid AI, the code it works on goes to that company. Your chats and pages are kept in your account, and the [privacy notice](https://harrington.technology/privacy) says how.
 
