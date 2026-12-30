@@ -4,11 +4,11 @@
 
 **Build apps with AI, from idea to release.**
 
-Tell Harrington what you want to make. It asks a few multiple-choice questions in plain English, writes the plan, builds the app in small steps with the checks written first, and gets it ready to release.
+Tell Harrington what you want to make. It asks a few multiple-choice questions in plain English, builds the app and checks that it works.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mac-dark.png">
-  <img src="assets/mac-light.png" width="100%" alt="Harrington for Mac, in a project called Garden Planner. Harrington has built the watering schedules and all its tests pass. Under the words Your turn it asks when a reminder should arrive, and recommends the evening before. A panel lists what done means.">
+  <img src="assets/mac-light.png" width="100%" alt="Harrington for Mac, in a project called Garden Planner. Harrington has built the watering schedules and all its tests pass. Under the words Your turn it asks when a reminder should arrive, and recommends the evening before. A panel says that two files changed and that the work is saved.">
 </picture>
 
 This is Harrington Technology's public repository. It holds the downloads for each release, the install steps and the licence. The code lives in a private repository.
@@ -62,15 +62,17 @@ Harrington never charges you for AI use.
 
 ## What works today
 
-- The steps from an idea to a plan, small pieces of work, the build and the release, kept in your project as plain text files you own
-- Multiple-choice questions with a recommendation, and every answer saved
-- Checks written before the code. Only you mark a piece of work done, once every check has passed.
+- Projects with chats in them, the same on your Mac, in your terminal, on your iPhone and on the website
+- A page for every project that shows what it is: its README with the pictures in it, or one Harrington puts together until there is one
+- Multiple-choice questions with a recommendation, and every answer saved. One you answer on your iPhone is answered on your Mac too.
+- When Harrington says the work is finished, it runs your project's own checks and shows you the result
+- Your Mac can stay awake while Harrington is open, so you can walk away from it. Leave the lid open.
 - More than 100 services to connect, such as GitHub, Notion, Linear, Figma, Slack and Stripe, and tools of your own through MCP
 - Harrington Pages: ask for a report, a plan or a price list, and share it with people you name, with your organisation or by link. What you made in Claude can come over as a page too.
-- Shared projects: invite somebody by email address, and they can read a project's plan, stories, releases and progress, never your chats or what you spend
+- Shared projects: invite somebody by email address, and they see what a project is for, its README and pictures, its key decisions and who is in it, never your chats or what you spend. You choose who can edit it
 - Any file in a message, such as a spreadsheet, a PDF or a ZIP
 
-Your files stay on your Mac. If you choose a paid AI, the code it works on goes to that company. Your chats and pages are kept in your account, and the [privacy notice](https://harrington.technology/privacy) says how.
+Your code stays on your Mac. If you choose a paid AI, the code it works on goes to that company. Your chats and pages, and each project's README and pictures, are kept in your account, and the [privacy notice](https://harrington.technology/privacy) says how.
 
 ## Uninstall
 
